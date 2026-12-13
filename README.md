@@ -76,3 +76,13 @@ Each output file includes execution time (seconds), patient coverage (%), averag
 If you use the source code or datasets provided in this repository, please cite the associated research paper and the archived version of this repository.
 
 The DOI will be added once the repository is archived on Zenodo.
+
+## Statement of Use
+
+The source code and datasets provided in this repository are intended for academic and research purposes, including reproducibility, benchmarking, and further research on drone-based medical delivery.
+
+The patient datasets are synthetic and do not contain real patient information. The provided code and datasets are intended for experimental evaluation and have not been validated for real-world medical operations.
+
+Users are requested to appropriately cite the associated research paper and this repository when using the code or datasets in their work.
+
+## References
