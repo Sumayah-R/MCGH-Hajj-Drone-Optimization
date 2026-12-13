@@ -177,4 +177,4 @@ If you use the source code or datasets provided in this repository, please cite 
 
 **Research paper:** [Full bibliographic reference].
 
-**Repository DOI:** [Zenodo DOI].
+**Repository DOI:** https://doi.org/10.5281/zenodo.25152825
